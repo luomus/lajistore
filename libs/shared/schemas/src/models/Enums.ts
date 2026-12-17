@@ -325,6 +325,7 @@ export type MKVEndangermentReasonEnum =
   | "MKV.endangermentReasonI"
   | "MKV.endangermentReasonS"
   | "MKV.endangermentReasonKil"
+  | "MKV.endangermentReasonL"
   | "MKV.endangermentReasonRis"
   | "MKV.endangermentReasonKv"
   | "MKV.endangermentReasonU"
@@ -1072,6 +1073,7 @@ export type MKVHabitatSpecificTypeEnum =
   | "MKV.habitatSpecificTypeVAK"
   | "MKV.habitatSpecificTypeCA"
   | "MKV.habitatSpecificTypeRA"
+  | "MKV.habitatSpecificTypeRV"
   | "MKV.habitatSpecificTypeLK"
   | "MKV.habitatSpecificTypeKA"
   | "MKV.habitatSpecificTypeKE";

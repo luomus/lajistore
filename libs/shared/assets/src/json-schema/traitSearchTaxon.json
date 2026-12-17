@@ -61,6 +61,7 @@
           "MKV.habitatSpecificTypeVAK",
           "MKV.habitatSpecificTypeCA",
           "MKV.habitatSpecificTypeRA",
+          "MKV.habitatSpecificTypeRV",
           "MKV.habitatSpecificTypeLK",
           "MKV.habitatSpecificTypeKA",
           "MKV.habitatSpecificTypeKE"
@@ -76,6 +77,7 @@
           "va – shady",
           "ca – calcareous effect",
           "ra – on the shore (aquatic habitat is essential for the distribution of the species)",
+          "rv – aquatic shores",
           "lk – fishless ponds",
           "ka – acidic rocks and boulder fields",
           "ke – intermediate-basic rock outcrops and boulder fields"

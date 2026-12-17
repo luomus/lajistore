@@ -355,6 +355,7 @@ export enum MKVEndangermentReasonEnum {
   "endangermentReasonI" = "MKV.endangermentReasonI",
   "endangermentReasonS" = "MKV.endangermentReasonS",
   "endangermentReasonKil" = "MKV.endangermentReasonKil",
+  "endangermentReasonL" = "MKV.endangermentReasonL",
   "endangermentReasonRis" = "MKV.endangermentReasonRis",
   "endangermentReasonKv" = "MKV.endangermentReasonKv",
   "endangermentReasonU" = "MKV.endangermentReasonU",
@@ -1147,6 +1148,7 @@ export enum MKVHabitatSpecificTypeEnum {
   "habitatSpecificTypeVAK" = "MKV.habitatSpecificTypeVAK",
   "habitatSpecificTypeCA" = "MKV.habitatSpecificTypeCA",
   "habitatSpecificTypeRA" = "MKV.habitatSpecificTypeRA",
+  "habitatSpecificTypeRV" = "MKV.habitatSpecificTypeRV",
   "habitatSpecificTypeLK" = "MKV.habitatSpecificTypeLK",
   "habitatSpecificTypeKA" = "MKV.habitatSpecificTypeKA",
   "habitatSpecificTypeKE" = "MKV.habitatSpecificTypeKE"
